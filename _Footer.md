@@ -1,5 +1,3 @@
----
-
 **API de Agendamentos Simples** 
  
 **Criado por Sidinei Silva®**  
