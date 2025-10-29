@@ -18,4 +18,6 @@ Garantir uma experiência prática e confiável para **prestadores e clientes**,
 
 ➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
 
+➡️ Acesse a seção [Swagger](./swagger.md) para visualizar a documentação detalhada de como utilizar.
+
 ➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
