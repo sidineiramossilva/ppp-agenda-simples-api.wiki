@@ -130,7 +130,3 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | RG-CT01 | Validar que todas as rotas protegidas exigem autenticação JWT. | 🔴 Alta |
 | RG-CT02 | Verificar que dados são armazenados apenas em memória (não persistentes após reinício). | 🟡 Média |
-| RG-CT03 | Verificar que todos os cadastros realizam validação de campos obrigatórios. | 🔴 Alta |
-| RG-CT04 | Validar que cada tipo de usuário tem acesso apenas às suas permissões. | 🔴 Alta |
-| RG-CT05 | Validar que o sistema impede operações em datas passadas. | 🔴 Alta |
-| RG-CT06 | Validar que o sistema impede duplicidade de registros (usuário, horário, agendamento). | 🔴 Alta |
