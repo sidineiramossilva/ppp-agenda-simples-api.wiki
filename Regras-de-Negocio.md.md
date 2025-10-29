@@ -26,6 +26,6 @@
 
 ---
 
-## 🧠 Para visualizar os detalhes das [User Stories e Critérios de Aceite](./gestao-de-usuarios.md)
+## 🧠 Para visualizar os detalhes das [User Stories e Critérios de Aceite](./User Stories e Critérios de Aceite.md)
 
 ---  
