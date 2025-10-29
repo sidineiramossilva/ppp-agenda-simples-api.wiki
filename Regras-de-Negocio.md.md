@@ -1,4 +1,5 @@
 # 🧾 Documentação das Regras de Negócio
+Aqui você encontrará todas as informações relacionadas às **regras de negócio**, **épicos**, **user stories** e **critérios de aceite** que definem o funcionamento do sistema.
 
 ## 🧩 Épicos
 
