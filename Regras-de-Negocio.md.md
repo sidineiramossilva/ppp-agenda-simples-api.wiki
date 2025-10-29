@@ -148,7 +148,4 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 
 - 🔑 **Autenticação JWT obrigatória** para rotas protegidas.  
 - 💾 **Dados armazenados em memória** (não persistentes).  
-- ⚠️ **Validação de campos obrigatórios** em todos os cadastros.  
-- 👥 **Respeito às permissões** de cada tipo de usuário.  
-- 🕐 **Não permite operações em datas passadas.**  
-- 🚫 **Não permite duplicidade** de registros (usuário, horário, agendamento).  
+
