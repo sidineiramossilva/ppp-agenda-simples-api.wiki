@@ -18,4 +18,4 @@ Garantir uma experiência prática e confiável para **prestadores e clientes**,
 
 ➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
 
-➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados baseado na ISO 29119-3.
+➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
