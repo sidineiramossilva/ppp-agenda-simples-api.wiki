@@ -1,7 +1,5 @@
 # 🧾 Documentação das Regras de Negócio
 
----
-
 ## 🧩 Épicos
 
 ### ⚙️ 1. Gestão de Usuários
@@ -28,8 +26,6 @@
 
 ## 🧠 User Stories e Critérios de Aceite
 
----
-
 ### ⚙️ Épico 1: Gestão de Usuários
 
 #### 👤 **User Story 1.1**
@@ -40,7 +36,7 @@
 - 🚫 Não é permitido cadastrar **usuários duplicados**.  
 - ⚠️ Campos obrigatórios devem ser **validados**.  
 
----
+##
 
 #### 🔐 **User Story 1.2**
 **Como usuário**, quero realizar login para acessar funcionalidades protegidas.  
@@ -50,7 +46,7 @@
 - 🧾 Retorna **token JWT válido**.  
 - ❌ Usuário e senha inválidos retornam **erro**.  
 
----
+##
 
 #### 🛡️ **User Story 1.3**
 **Como sistema**, quero garantir que apenas usuários autenticados acessem rotas protegidas.  
@@ -71,7 +67,7 @@
 - 🏷️ **Nome do atendente** é obrigatório.  
 - ✅ Atendente criado com sucesso retorna **dados do atendente**.  
 
----
+##
 
 #### 🔎 **User Story 2.2**
 **Como usuário**, quero consultar a lista de atendentes disponíveis.  
@@ -91,7 +87,7 @@
 - 📝 **Nome** e **telefone** são obrigatórios.  
 - ✅ Cliente criado com sucesso retorna **dados do cliente**.  
 
----
+##
 
 #### 🔍 **User Story 3.2**
 **Como cliente**, quero consultar meus dados cadastrados.  
@@ -113,7 +109,7 @@
 - 🚫 Não permite **horários duplicados** para o mesmo atendente.  
 - ✅ **Atendente deve existir**.  
 
----
+##
 
 #### ⏰ **User Story 4.2**
 **Como usuário**, quero consultar horários disponíveis de um atendente.  
@@ -136,7 +132,7 @@
 - 🚫 Não permite **agendamentos duplicados** para cliente ou atendente no mesmo horário.  
 - 🔎 **Atendente deve existir**.  
 
----
+##
 
 #### 📋 **User Story 5.2**
 **Como cliente**, quero consultar meus agendamentos realizados.  
@@ -155,5 +151,3 @@
 - 👥 **Respeito às permissões** de cada tipo de usuário.  
 - 🕐 **Não permite operações em datas passadas.**  
 - 🚫 **Não permite duplicidade** de registros (usuário, horário, agendamento).  
-
----
