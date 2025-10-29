@@ -125,3 +125,5 @@
 - 👥 **Respeito às permissões** de cada tipo de usuário.  
 - 🕐 **Não permite operações em datas passadas.**  
 - 🚫 **Não permite duplicidade** de registros (usuário, horário, agendamento).
+
+---
