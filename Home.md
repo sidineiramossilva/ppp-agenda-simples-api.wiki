@@ -3,7 +3,6 @@ Welcome to the ppp-agenda-simples-api wiki!
 # 🧭 Visão Geral do Projeto
 
 Bem-vindo à documentação do projeto!  
-Aqui você encontrará todas as informações relacionadas às **regras de negócio**, **épicos**, **user stories** e **critérios de aceite** que definem o funcionamento do sistema.
 
 O objetivo deste projeto é oferecer uma solução simples e eficiente para **gestão de agendamentos**, permitindo que **prestadores de serviço**, **atendentes** e **clientes** realizem operações de forma organizada e segura.
 
