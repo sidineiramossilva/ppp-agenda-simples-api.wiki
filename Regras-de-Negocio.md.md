@@ -4,7 +4,7 @@
 
 ## 🧩 Épicos
 
-### ⚙️ 1. Gestão de Usuários
+### ⚙️ 1. Gestão de Usuários [Épico 1: Gestão de Usuários](./gestao-de-usuarios.md)
 - 👤 Cadastro e autenticação de usuários (prestador, cliente)  
 - 🔐 Permissões de acesso por tipo de usuário  
 
