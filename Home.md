@@ -2,9 +2,9 @@ Welcome to the ppp-agenda-simples-api wiki!
 
 # 🧭 Visão Geral do Projeto
 
-Bem-vindo à documentação do projeto!  
+Bem-vindo à documentação do projeto de portfólio pessoal!  
 
-O objetivo deste projeto é oferecer uma solução simples e eficiente para **gestão de agendamentos**, permitindo que **prestadores de serviço**, **atendentes** e **clientes** realizem operações de forma organizada e segura.
+A API de Agendamentos Simples tem por objetivo oferecer uma solução simples e eficiente para **gestão de agendamentos**, permitindo que **prestadores de serviço**, **atendentes** e **clientes** realizem operações de forma organizada e segura.
 
 ---
 
