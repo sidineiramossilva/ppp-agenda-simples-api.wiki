@@ -17,4 +17,4 @@ Garantir uma experiência prática e confiável para **prestadores e clientes**,
 
 ## 📄 Próximos Passos
 
-➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos e user stories detalhados.
+➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos.
