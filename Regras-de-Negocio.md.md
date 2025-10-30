@@ -141,11 +141,3 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 **Critérios de Aceite:**
 - 🔐 Apenas o **próprio cliente** pode consultar seus agendamentos.  
 - 📄 Retorna **lista de agendamentos do cliente**.  
-
----
-
-## ⚖️ Regras Gerais de Negócio
-
-- 🔑 **Autenticação JWT obrigatória** para rotas protegidas.  
-- 💾 **Dados armazenados em memória** (não persistentes).  
-
