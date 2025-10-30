@@ -17,3 +17,5 @@ A API de Agendamento Simples tem por objetivo oferecer uma solução simples e e
 ➡️ Acesse a seção [Plano de Testes](./plano-de-testes.md) para visualizar o escopo.
 
 ➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
+
+➡️ Acesse a seção [Postman](./postman.md) para visualizar as execuções do testes com relatório de evidências.
