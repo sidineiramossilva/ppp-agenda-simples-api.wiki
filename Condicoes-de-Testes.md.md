@@ -27,15 +27,6 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 ---
 
-### User Story 1.3 - **Como sistema**, quero garantir que apenas usuários autenticados acessem rotas protegidas.
-
-| ID | Descrição da Condição de Teste | Prioridade |
-|----|--------------------------------|-------------|
-| CT01 | Verificar acesso negado a rotas protegidas sem token JWT. | 🔴 Alta |
-| CT02 | Verificar acesso permitido com token JWT válido. | 🔴 Alta |
-
----
-
 ## 🧑‍💼 Épico 2 – Gestão de Atendentes
 
 ### User Story 2.1 - **Como prestador**, quero cadastrar atendentes para disponibilizar serviços.
@@ -44,7 +35,9 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que apenas usuários do tipo “prestador” podem cadastrar atendentes. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar retorno dos dados do atendente cadastrado com sucesso. | 🟡 Média |
+| CT03 | Validar atendente cadastrado com sucesso. | 🟡 Média |
+| CT04 | Validar cadastro de atendente sem token informado retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar cadastro de atendente com token informado invalido retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -65,7 +58,9 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que apenas usuários do tipo “cliente” podem cadastrar. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar retorno dos dados do cliente cadastrado com sucesso. | 🟡 Média |
+| CT03 | Validar cliente cadastrado com sucesso. | 🟡 Média |
+| CT04 | Validar cadastro de cliente sem token informado retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar cadastro de cliente com token informado invalido retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -75,6 +70,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que apenas o próprio cliente pode consultar seus dados. | 🔴 Alta |
 | CT02 | Verificar retorno de erro quando cliente não existe. | 🔴 Alta |
+| CT03 | Validar consulta de cliente sem token informado retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar consulta de cliente com token informado invalido retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -88,6 +85,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT02 | Verificar que data e hora não podem ser no passado. | 🔴 Alta |
 | CT03 | Validar que não é permitido cadastrar horários duplicados para o mesmo atendente. | 🔴 Alta |
 | CT04 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
+| CT05 | Validar cadastro de horários sem token informado retornam erro de validação. | 🔴 Alta |
+| CT06 | Validar cadastro de horários com token informado invalido retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -111,6 +110,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT03 | Verificar que não é possível agendar datas passadas. | 🔴 Alta |
 | CT04 | Validar que não seja permitidos agendamentos duplicados de data e horário para o mesmo atendente). | 🔴 Alta |
 | CT05 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
+| CT06 | Validar agendamento sem token informado retornam erro de validação. | 🔴 Alta |
+| CT07 | Validar agendamento com token informado invalido retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -119,14 +120,6 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
 | CT01 | Validar que cliente pode consultar apenas seus próprios agendamentos. | 🔴 Alta |
-| CT02 | Verificar retorno correto da lista de agendamentos do cliente. | 🟡 Média |
-
----
-
-## ⚖️ Regras Gerais de Negócio
-*(Aplicáveis a todos os épicos e user stories)*
-
-| ID | Descrição | Prioridade |
-|----|--------------------------------|-------------|
-| RG-CT01 | Validar que todas as rotas protegidas exigem autenticação JWT. | 🔴 Alta |
-| RG-CT02 | Verificar que dados são armazenados apenas em memória (não persistentes após reinício). | 🟡 Média |
+| CT02 | Validar que apenas cliente pode consultar os agendamentos. | 🟡 Média |
+| CT04 | Validar consulta de agendamento sem token informado retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar consulta de agendamento com token informado invalido retornam erro de validação. | 🔴 Alta |
