@@ -20,4 +20,6 @@ Garantir uma experiência prática e confiável para **prestadores e clientes**,
 
 ➡️ Acesse a seção [Swagger](./swagger.md) para visualizar a documentação detalhada de como utilizar.
 
+➡️ Acesse a seção [Plano de Testes](./plano-de-testes.md) para visualizar o escopo.
+
 ➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
