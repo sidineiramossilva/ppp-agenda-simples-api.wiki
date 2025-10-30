@@ -8,12 +8,6 @@ A API de Agendamento Simples tem por objetivo oferecer uma solução simples e e
 
 ---
 
-## ⚙️ Objetivo Principal
-
-Garantir uma experiência prática e confiável para **prestadores e clientes**, com autenticação segura, validações consistentes e regras claras de negócio.
-
----
-
 ## 📄 Próximos Passos
 
 ➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
