@@ -2,7 +2,6 @@
 
 **[Home](Home)**
 
-## 🎯 Objetivo
 Esta documentação descreve como utilizar o **Swagger** para testar e explorar a **API de Agendamento Simples**.
 
 ## 🌐 Como acessar no navegador
