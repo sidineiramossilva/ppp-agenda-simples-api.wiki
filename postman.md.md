@@ -4,8 +4,8 @@
 
 | Data de Execução | Módulos | Total de Condições de Testes | Passou | Falhou | Status |
 |------------------|---------|------------------------------|--------|--------|--------|
-| 29/10/2025 | Usuários | 5 | 5 | 0 | ✅ Concluido |
-|  | Atendentes | 7 |  |  | ⏳ Pendente |
+| 29/10/2025 | Usuários | 6 | 6 | 0 | ✅ Concluido |
+| 31/10/2025 | Atendentes | 6 | 6 | 0 | ✅ Concluido |
 |  | Clientes | 9 |  |  | ⏳ Pendente |
 |  | Horários Disponíveis | 8 |  |  | ⏳ Pendente |
 |  | Agendamentos | 11 |  |  | ⏳ Pendente |
@@ -18,13 +18,13 @@
 
 #### User Story 1.1 - **Como usuário**, quero me cadastrar como prestador ou cliente para acessar o sistema.
 
-- **CT01** - Validar usuário com nome, senha e tipo cadastrado com sucesso. 
+- **CT01** - Validar cadastro de usuário com nome, senha e tipo prestador ou cliente, deve cadastrado com sucesso. 
   
   **Situação:** ✅ PASSOU
   
   **Evidência:** 
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT01.png">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT01.png" width="1000">
  
 - **CT02** - Verificar se o sistema impede cadastro de usuários duplicados com mesmo nome.
 
@@ -32,15 +32,23 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT02.png">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT02.png" width="1000">
 
-- **CT03** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação.
+- **CT03** - Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação.
 
   **Situação:** ✅ PASSOU 
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT03.png">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT03.png" width="1000">
+
+- **CT04** - Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação.
+
+  **Situação:** ✅ PASSOU 
+  
+  **Evidência:**  
+  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Usuario%20-%20US1.1%20-%20CT04.png" width="1000">
 
 #### User Story 1.2 - **Como usuário**, quero realizar login para acessar funcionalidades protegidas.
 
@@ -50,7 +58,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT01.png">  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT01.png" width="1000">  
   
 - **CT02** - Validar login com nome ou senha inválidos se retorna mensagem de erro.
 
@@ -58,4 +66,60 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT02.png">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT02.png" width="1000">
+
+---
+
+### 🧑‍💼 Atendentes
+
+#### User Story 2.1 - **Como prestador**, quero cadastrar atendentes para disponibilizar serviços.
+
+- **CT01** - Validar que usuários com o tipo diferente de prestador não podem cadastrar atendentes. 
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT01.png" width="1000">
+
+- **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação. 
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT02.png" width="1000">
+
+- **CT03** - Validar atendente cadastrado com sucesso. 
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT03.png" width="1000">
+
+- **CT04** - Validar cadastro de atendente sem token informado, deve retornam erro de validação. 
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT04.png" width="1000">
+
+- **CT05** - Validar cadastro de atendente com token informado invalido, deve retornam erro de validação.
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT05.png" width="1000">
+
+#### User Story 2.2 - **Como usuário**, quero consultar a lista de atendentes disponíveis.
+
+- **CT01** - Verificar se é possível consultar lista completa de atendentes. 
+
+  **Situação:** ✅ PASSOU
+
+  **Evidência:**
+
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.2%20-%20CT01.png" width="1000">
