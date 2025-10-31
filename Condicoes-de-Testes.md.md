@@ -6,9 +6,7 @@
 As Condições de Teste foram definidas com base na análise da estrutura e documentação das regras de negócio da **API de Agendamento Simples**.
 A API foi desenvolvido para permitir o agendamento de horários entre **clientes** e **prestadores de serviço**, de forma simples, rápida e segura.  
 
----
-
-## ⚙️ Épico 1 – Gestão de Usuários
+## 🧑‍💻 Épico 1 – Gestão de Usuários
 
 ### User Story 1.1 - **Como usuário**, quero me cadastrar como prestador ou cliente para acessar o sistema.
 
@@ -19,7 +17,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT03 | Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação. | 🔴 Alta |
 | CT04 | Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação. | 🔴 Alta |
 
----
+##
 
 ### User Story 1.2 - **Como usuário**, quero realizar login para acessar funcionalidades protegidas.
 
@@ -28,7 +26,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT01 | Validar login com nome e senha válidos se retorna token JWT. | 🔴 Alta |
 | CT02 | Validar login com nome ou senha inválidos se retorna mensagem de erro. | 🔴 Alta |
 
----
+##
 
 ## 🧑‍💼 Épico 2 – Gestão de Atendentes
 
@@ -42,7 +40,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT04 | Validar cadastro de atendente sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT05 | Validar cadastro de atendente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
----
+##
 
 ### User Story 2.2 - **Como usuário**, quero consultar a lista de atendentes disponíveis.
 
@@ -50,7 +48,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Verificar se é possível consultar lista completa de atendentes. | 🔴 Alta |
 
----
+##
 
 ## 👥 Épico 3 – Gestão de Clientes
 
@@ -64,7 +62,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT04 | Validar cadastro de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT05 | Validar cadastro de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
----
+##
 
 ### User Story 3.2 - **Como cliente**, quero consultar meus dados cadastrados.
 
@@ -90,7 +88,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT05 | Validar cadastro de horários sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT06 | Validar cadastro de horários com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
----
+##
 
 ### User Story 4.2 - **Como usuário**, quero consultar horários disponíveis de um atendente.
 
@@ -115,7 +113,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT06 | Validar agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT07 | Validar agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
----
+##
 
 ### User Story 5.2 - **Como cliente**, quero consultar meus agendamentos realizados.
 
