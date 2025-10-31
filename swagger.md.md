@@ -5,15 +5,11 @@
 ## 🎯 Objetivo
 Esta documentação descreve como utilizar o **Swagger** para testar e explorar a **API de Agendamento Simples**.
 
----
-
 ## 🌐 Como acessar no navegador
 1. Certifique-se de que a API está rodando localmente.  
 2. Acesse o endereço no navegador: http://localhost:3000/docs/
 
----
-
-## 🧭 Como usar
+## 🛠️ Como usar
 
 ### 1️⃣ Acessar o Swagger
 - Abra o navegador.  
@@ -44,33 +40,29 @@ http://localhost:3000/docs/
    - Preencha os parâmetros  
    - Clique em **Execute**
 
----
-
-## 📚 Endpoints disponíveis
+## 🔗 Endpoints disponíveis
 
 ### 🧑‍💻 1. Usuários
 - **POST `/usuarios`** → Cadastro de usuário (prestador ou cliente)  
 - **POST `/login`** → Login de usuário (retorna token JWT)
 
-### 👨‍🔧 2. Atendentes
+### 🧑‍💼 2. Atendentes
 - **POST `/atendentes`** → Cadastro de atendente *(requer autenticação como prestador)*  
 - **GET `/atendentes`** → Listar atendentes
 
-### 👤 3. Clientes
+### 👥 3. Clientes
 - **POST `/clientes`** → Cadastro de cliente *(requer autenticação como cliente)*  
 - **GET `/clientes?id=ID`** → Buscar dados do cliente *(requer autenticação como cliente)*
 
-### ⏰ 4. Horários
+### 🕒 4. Horários
 - **POST `/horarios`** → Cadastro de horário disponível do atendente *(requer autenticação como prestador)*  
 - **GET `/horarios?atendenteId=ID`** → Listar horários disponíveis
 
-### 📅 5. Agendamentos
+### 📆 5. Agendamentos
 - **POST `/agendamentos`** → Cadastro de agendamento *(requer autenticação como cliente)*  
 - **GET `/agendamentos`** → Listar agendamentos do cliente *(requer autenticação como cliente)*
 
----
-
-## 🧱 Esquemas
+## 🗂️ Esquemas
 
 | Entidade | Campos | Campos obrigatórios |
 |-----------|-------------------|----------------------|
@@ -79,8 +71,6 @@ http://localhost:3000/docs/
 | **Cliente** | id, nome, telefone | nome, telefone |
 | **HorarioDisponivel** | id, atendenteId, data, hora | atendenteId, data, hora |
 | **Agendamento** | id, clienteId, atendenteId, data, hora | clienteId, atendenteId, data, hora |
-
----
 
 ## 💡 Dicas importantes
 - Consulte sempre o arquivo **`swagger.yaml`** para detalhes sobre parâmetros e respostas.  
