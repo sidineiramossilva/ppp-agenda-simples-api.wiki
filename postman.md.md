@@ -122,4 +122,4 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.2%20-%20CT01.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.2%20-%20CT01.png" width="900">
