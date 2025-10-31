@@ -14,11 +14,9 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 |  | Horários Disponíveis | 8 |  |  | ⏳ Pendente |
 |  | Agendamentos | 11 |  |  | ⏳ Pendente |
 
----
-
 ## 🧾 Evidências Detalhadas
 
-### 👤 Usuários
+### 🧑‍💻 Usuários
 
   <details>
     <summary><strong>User Story 1.1</strong> - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.</summary>
