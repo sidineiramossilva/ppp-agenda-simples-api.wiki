@@ -1,5 +1,7 @@
 # 🧪 Execução dos Testes e Relatório de Evidências
 
+Os testes foram realizados utilizando a ferramenta Postman, seguindo as condições de testes definidas previamente para cada módulo. Durante a execução, foram validados os principais cenários funcionais, verificando o correto comportamento das requisições, respostas e regras de negócio implementadas. O objetivo foi verificar se todas as funcionalidades da API estão funcionando corretamente e atenderam aos resultados esperados.
+
 ## 📊 Resumo da Execução
 
 | Data de Execução | Módulos | Total de Condições de Testes | Passou | Falhou | Status |
