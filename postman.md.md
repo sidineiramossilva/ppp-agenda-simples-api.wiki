@@ -1,6 +1,10 @@
 # 🧪 Execução dos Testes e Relatório de Evidências
 
-**[Home](Home)**
+<p align="leght">
+  <a href="Home">
+    <img src="https://img.shields.io/badge/%20Home-blue?style=for-the-badge" alt="Voltar à Home">
+  </a>
+</p>
 
 Os testes foram realizados utilizando a ferramenta Postman, seguindo as condições de testes definidas previamente para cada módulo. Durante a execução, foram validados os principais cenários funcionais, verificando o correto comportamento das requisições, respostas e regras de negócio implementadas. O objetivo foi verificar se todas as funcionalidades da API estão funcionando corretamente e atenderam aos resultados esperados.
 
