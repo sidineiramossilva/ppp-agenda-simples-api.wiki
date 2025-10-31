@@ -1,6 +1,10 @@
 # 🧾 Documentação das Regras de Negócio
 
-**[Home](Home)**
+<p align="leght">
+  <a href="Home">
+    <img src="https://img.shields.io/badge/%20Home-blue?style=for-the-badge" alt="Voltar à Home">
+  </a>
+</p>
 
 Aqui você encontrará todas as informações relacionadas às **regras de negócio**, **épicos**, **user stories** e **critérios de aceite** que definem o funcionamento do sistema.
 
