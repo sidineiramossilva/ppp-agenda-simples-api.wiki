@@ -37,8 +37,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT01 | Validar que apenas usuários do tipo “prestador” podem cadastrar atendentes. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
 | CT03 | Validar atendente cadastrado com sucesso. | 🟡 Média |
-| CT04 | Validar cadastro de atendente sem token informado retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar cadastro de atendente com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar cadastro de atendente sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar cadastro de atendente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -59,8 +59,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT01 | Validar que apenas usuários do tipo “cliente” podem cadastrar. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
 | CT03 | Validar cliente cadastrado com sucesso. | 🟡 Média |
-| CT04 | Validar cadastro de cliente sem token informado retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar cadastro de cliente com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar cadastro de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar cadastro de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -70,8 +70,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que apenas o próprio cliente pode consultar seus dados. | 🔴 Alta |
 | CT02 | Verificar retorno de erro quando cliente não existe. | 🔴 Alta |
-| CT03 | Validar consulta de cliente sem token informado retornam erro de validação. | 🔴 Alta |
-| CT04 | Validar consulta de cliente com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT03 | Validar consulta de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar consulta de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -85,8 +85,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT02 | Verificar que data e hora não podem ser no passado. | 🔴 Alta |
 | CT03 | Validar que não é permitido cadastrar horários duplicados para o mesmo atendente. | 🔴 Alta |
 | CT04 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
-| CT05 | Validar cadastro de horários sem token informado retornam erro de validação. | 🔴 Alta |
-| CT06 | Validar cadastro de horários com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar cadastro de horários sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT06 | Validar cadastro de horários com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -110,8 +110,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT03 | Verificar que não é possível agendar datas passadas. | 🔴 Alta |
 | CT04 | Validar que não seja permitidos agendamentos duplicados de data e horário para o mesmo atendente). | 🔴 Alta |
 | CT05 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
-| CT06 | Validar agendamento sem token informado retornam erro de validação. | 🔴 Alta |
-| CT07 | Validar agendamento com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT06 | Validar agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT07 | Validar agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
@@ -121,5 +121,5 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que cliente pode consultar apenas seus próprios agendamentos. | 🔴 Alta |
 | CT02 | Validar que apenas cliente pode consultar os agendamentos. | 🟡 Média |
-| CT03 | Validar consulta de agendamento sem token informado retornam erro de validação. | 🔴 Alta |
-| CT04 | Validar consulta de agendamento com token informado invalido retornam erro de validação. | 🔴 Alta |
+| CT03 | Validar consulta de agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar consulta de agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
