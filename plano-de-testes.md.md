@@ -8,7 +8,7 @@
 
 Garantir uma experiência prática e confiável para **prestadores e clientes**, com autenticação segura, validações consistentes e funcionamento conforme esperado.
 
-## 📌 Escopo
+## 🎯 Escopo
 
 O escopo define os **módulos e endpoints** que serão testados na API de Agendamento Simples, indicando o **progresso atual** de cada um.
 
