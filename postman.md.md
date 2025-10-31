@@ -24,7 +24,7 @@
   
   **Evidência:** 
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT01.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT01.png" width="800">
  
 - **CT02** - Verificar se o sistema impede cadastro de usuários duplicados com mesmo nome.
 
@@ -32,7 +32,7 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT02.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT02.png" width="800">
 
 - **CT03** - Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação.
 
@@ -40,7 +40,7 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT03.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT03.png" width="800">
 
 - **CT04** - Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação.
 
@@ -48,7 +48,7 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Usuario%20-%20US1.1%20-%20CT04.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Usuario%20-%20US1.1%20-%20CT04.png" width="800">
 
 #### User Story 1.2 - **Como usuário**, quero realizar login para acessar funcionalidades protegidas.
 
@@ -58,7 +58,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT01.png" width="1000">  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT01.png" width="800">  
   
 - **CT02** - Validar login com nome ou senha inválidos se retorna mensagem de erro.
 
@@ -66,7 +66,7 @@
   
   **Evidência:**  
   
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT02.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT02.png" width="800">
 
 ---
 
@@ -80,7 +80,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT01.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT01.png" width="800">
 
 - **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação. 
 
@@ -88,7 +88,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT02.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT02.png" width="800">
 
 - **CT03** - Validar atendente cadastrado com sucesso. 
 
@@ -96,7 +96,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT03.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT03.png" width="800">
 
 - **CT04** - Validar cadastro de atendente sem token informado, deve retornam erro de validação. 
 
@@ -104,7 +104,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT04.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT04.png" width="800">
 
 - **CT05** - Validar cadastro de atendente com token informado invalido, deve retornam erro de validação.
 
@@ -112,7 +112,7 @@
 
   **Evidência:**
 
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT05.png" width="1000">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT05.png" width="800">
 
 #### User Story 2.2 - **Como usuário**, quero consultar a lista de atendentes disponíveis.
 
