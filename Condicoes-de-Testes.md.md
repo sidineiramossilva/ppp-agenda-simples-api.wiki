@@ -1,10 +1,7 @@
 # 🧪 Condições de Teste Baseadas na ISO 29119-3
-
-**[Home](Home)**
-
-<p align="right">
+<p align="leght">
   <a href="Home">
-    <img src="https://img.shields.io/badge/🏠%20Home-blue?style=for-the-badge" alt="Voltar à Home">
+    <img src="https://img.shields.io/badge/%20Home-blue?style=for-the-badge" alt="Voltar à Home">
   </a>
 </p>
 
