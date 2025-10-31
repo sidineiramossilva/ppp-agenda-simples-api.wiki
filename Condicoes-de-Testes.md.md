@@ -5,7 +5,6 @@
   </a>
 </p>
 
-### 📝 Contexto
 As Condições de Teste foram definidas com base na análise da estrutura e documentação das regras de negócio da **API de Agendamento Simples**.
 A API foi desenvolvido para permitir o agendamento de horários entre **clientes** e **prestadores de serviço**, de forma simples, rápida e segura.  
 
