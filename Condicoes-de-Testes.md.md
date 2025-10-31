@@ -58,7 +58,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que apenas usuários do tipo “cliente” podem cadastrar. | 🔴 Alta |
+| CT01 | Validar que usuários com o tipo diferente de cliente não podem cadastrar atendentes. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
 | CT03 | Validar cliente cadastrado com sucesso. | 🟡 Média |
 | CT04 | Validar cadastro de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
