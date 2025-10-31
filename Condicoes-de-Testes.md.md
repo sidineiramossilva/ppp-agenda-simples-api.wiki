@@ -46,7 +46,6 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
 | CT01 | Verificar se é possível consultar lista completa de atendentes. | 🔴 Alta |
-| CT02 | Validar que lista de atendentes é retornada mesmo sem filtros. | 🟡 Média |
 
 ---
 
