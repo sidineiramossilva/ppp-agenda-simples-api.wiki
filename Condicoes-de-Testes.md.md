@@ -124,5 +124,9 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT03 | Validar consulta de agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT04 | Validar consulta de agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
-[⬆️ Voltar ao topo](#-condicoes-de-teste-baseadas-na-iso-29119-3)
+<p align="right">
+  <a href="#-condicoes-de-teste-baseadas-na-iso-29119-3">
+    <img src="https://img.shields.io/badge/⬆️%20Voltar%20ao%20Topo-blue?style=for-the-badge" alt="Voltar ao topo">
+  </a>
+</p>
 
