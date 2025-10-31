@@ -1,5 +1,7 @@
 # 🧾 Documentação Swagger - API de Agendamento Simples
 
+**[Home](Home)**
+
 ## 🎯 Objetivo
 Esta documentação descreve como utilizar o **Swagger** para testar e explorar a **API de Agendamento Simples**.
 
