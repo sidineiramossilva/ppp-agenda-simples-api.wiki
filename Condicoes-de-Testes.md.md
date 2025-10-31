@@ -12,9 +12,10 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição  | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar usuário com nome, senha e tipo cadastrado com sucesso. | 🔴 Alta |
+| CT01 | Validar cadastro de usuário com nome, senha e tipo prestador ou cliente, deve cadastrado com sucesso. | 🔴 Alta |
 | CT02 | Verificar se o sistema impede cadastro de usuários duplicados com mesmo nome. | 🔴 Alta |
-| CT03 | Verificar se os campos obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
+| CT03 | Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação. | 🔴 Alta |
+| CT04 | Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
