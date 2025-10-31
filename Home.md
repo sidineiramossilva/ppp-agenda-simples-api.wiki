@@ -1,14 +1,10 @@
-Welcome to the ppp-agenda-simples-api wiki!
-
-# 🧭 Visão Geral do Projeto
+# 🗓️ API de Agendamento Simples
 
 Bem-vindo à documentação do projeto de portfólio pessoal!  
 
 A API de Agendamento Simples tem por objetivo oferecer uma solução simples e eficiente para **gestão de agendamentos**, permitindo que **prestadores de serviço**, **atendentes** e **clientes** realizem operações de forma organizada e segura.
 
----
-
-## 📄 Próximos Passos
+Abaixo você vai encontrar a documentação completa:
 
 ➡️ Acesse a seção [Regras de Negócio](./Regras-de-Negocio.md) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
 
