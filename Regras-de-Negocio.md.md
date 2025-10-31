@@ -26,9 +26,7 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 - Cadastro de agendamentos  
 - Consulta de agendamentos do cliente  
 
----
-
-## 🧠 User Stories e Critérios de Aceite
+## 📖 User Stories e Critérios de Aceite
 
 ### 👤 Épico 1: Gestão de Usuários
 
