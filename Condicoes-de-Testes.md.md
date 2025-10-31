@@ -34,8 +34,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que apenas usuários do tipo “prestador” podem cadastrar atendentes. | 🔴 Alta |
-| CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
+| CT01 | Validar que usuários com o tipo diferente de prestador não podem cadastrar atendentes. | 🔴 Alta |
+| CT02 | Verificar se os campos obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
 | CT03 | Validar atendente cadastrado com sucesso. | 🟡 Média |
 | CT04 | Validar cadastro de atendente sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT05 | Validar cadastro de atendente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
