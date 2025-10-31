@@ -123,3 +123,6 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | CT02 | Validar que apenas cliente pode consultar os agendamentos. | 🟡 Média |
 | CT03 | Validar consulta de agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT04 | Validar consulta de agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+
+[⬆️ Voltar ao topo](#-condicoes-de-teste-baseadas-na-iso-29119-3)
+
