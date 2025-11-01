@@ -141,3 +141,87 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.2%20-%20CT01.png" width="800">
 
   </details>
+
+### 👥 Clientes
+
+<details>
+    <summary><strong>User Story 3.1</strong> - Como cliente quero cadastrar meus dados para agendar serviços.</summary>
+
+- **CT01** - Validar que usuários com o tipo diferente de cliente não podem cadastrar atendentes.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT02** - Verificar se os campo obrigatórios não preenchidos retornam erro de validação.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT03** - Validar cliente cadastrado com sucesso.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT04** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT05** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+  </details>
+
+  <details>
+    <summary><strong>User Story 3.2</strong> - Como cliente quero consultar meus dados cadastrados.</summary>
+
+  - **CT01** - Validar que apenas o próprio cliente pode consultar seus dados.
+
+    **Situação:** 
+
+    **Evidência:**
+
+    <img src="" width="800">
+
+  - **CT02** - Verificar retorno de erro quando cliente não existe.
+
+    **Situação:** 
+
+    **Evidência:**
+
+    <img src="" width="800">
+
+  - **CT03** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
+  
+  **Situação:** 
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+  - **CT04** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
+  
+  **Situação:** 
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+  </details>
