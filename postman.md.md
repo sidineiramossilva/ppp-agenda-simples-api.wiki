@@ -142,6 +142,8 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   </details>
 
+---
+
 ### 👥 Clientes
 
 <details>
@@ -210,18 +212,20 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   - **CT03** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
   
-  **Situação:** 
+    **Situação:** 
   
-  **Evidência:** 
+    **Evidência:** 
 
-  <img src="" width="800">
+    <img src="" width="800">
 
   - **CT04** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
   
-  **Situação:** 
+    **Situação:** 
   
-  **Evidência:** 
+    **Evidência:** 
 
-  <img src="" width="800">
+    <img src="" width="800">
 
   </details>
+
+---
