@@ -70,10 +70,11 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que apenas o próprio cliente pode consultar seus dados. | 🔴 Alta |
-| CT02 | Verificar retorno de erro quando cliente não existe. | 🔴 Alta |
-| CT03 | Validar consulta de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT04 | Validar consulta de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Validar que usuários do tipo cliente podem consultar os dados do cliente. | 🔴 Alta |
+| CT02 | Validar que usuários com o tipo diferente de cliente não podem consultar os dados do cliente. | 🔴 Alta |
+| CT03 | Verificar retorno de erro quando cliente não existe. | 🔴 Alta |
+| CT04 | Validar consulta de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT05 | Validar consulta de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ---
 
