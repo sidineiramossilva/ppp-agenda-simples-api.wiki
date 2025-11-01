@@ -14,7 +14,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 |------------------|---------|------------------------------|--------|--------|--------|
 | 29/10/2025 | Usuários | 6 | 6 | 0 | ✅ Concluido |
 | 31/10/2025 | Atendentes | 6 | 6 | 0 | ✅ Concluido |
-|  | Clientes | 9 |  |  | ⏳ Pendente |
+| 01/11/2025 | Clientes | 10 | 10 | 0 | ✅ Concluido |
 |  | Horários Disponíveis | 8 |  |  | ⏳ Pendente |
 |  | Agendamentos | 11 |  |  | ⏳ Pendente |
 
@@ -155,7 +155,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT01.png" width="800">
 
 - **CT02** - Verificar se os campo obrigatórios não preenchidos retornam erro de validação.
   
@@ -163,7 +163,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT02.png" width="800">
 
 - **CT03** - Validar cliente cadastrado com sucesso.
   
@@ -171,7 +171,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT03.png" width="800">
 
 - **CT04** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
   
@@ -179,7 +179,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT04.png" width="800">
 
 - **CT05** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
   
@@ -187,44 +187,52 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT05.png" width="800">
 
   </details>
 
   <details>
     <summary><strong>User Story 3.2</strong> - Como cliente quero consultar meus dados cadastrados.</summary>
 
-  - **CT01** - Validar que apenas o próprio cliente pode consultar seus dados.
+  - **CT01** - Validar que usuários do tipo cliente podem consultar os dados do cliente.
 
-    **Situação:** 
-
-    **Evidência:**
-
-    <img src="" width="800">
-
-  - **CT02** - Verificar retorno de erro quando cliente não existe.
-
-    **Situação:** 
+    **Situação:** ✅ PASSOU
 
     **Evidência:**
 
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT01.png" width="800">
 
-  - **CT03** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
+  - **CT02** - Validar que usuários com o tipo diferente de cliente não podem consultar os dados do cliente.
+
+    **Situação:** ✅ PASSOU
+
+    **Evidência:**
+
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT02.png" width="800">
+
+  - **CT03** - Verificar retorno de erro quando cliente não existe.
+
+    **Situação:** ✅ PASSOU
+
+    **Evidência:**
+
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT03.png" width="800">
+
+  - **CT04** - Validar consulta de cliente sem token informado, deve retornam erro de validação.
   
-    **Situação:** 
+    **Situação:** ✅ PASSOU
   
     **Evidência:** 
 
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/b10a9a7e393097543f84643b09381c65cfabeae3/evidencias-postman/cliente/US3.2%20-%20CT04.png" width="800">
 
-  - **CT04** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
+  - **CT05** - Validar consulta de cliente com token informado invalido, deve retornam erro de validação.
   
-    **Situação:** 
+    **Situação:** ✅ PASSOU
   
     **Evidência:** 
 
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/b10a9a7e393097543f84643b09381c65cfabeae3/evidencias-postman/cliente/US3.2%20-%20CT05.png" width="800">
 
   </details>
 
