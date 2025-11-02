@@ -12,7 +12,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
 | Data de Execução | Módulos | Total de Condições de Testes | Passou | Falhou | Status |
 |------------------|---------|------------------------------|--------|--------|--------|
-| 29/10/2025 | Usuários | 6 | 6 | 0 | ✅ Concluido |
+| 29/10/2025 | Usuários | 6 | 5 | 1 | ✅ Concluido |
 | 31/10/2025 | Atendentes | 6 | 6 | 0 | ✅ Concluido |
 | 01/11/2025 | Clientes | 10 | 10 | 0 | ✅ Concluido |
 | 01/11/2025 | Horários Disponíveis | 9 | 9 | 0 | ✅ Concluido |
@@ -56,6 +56,14 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   **Evidência:**  
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Usuario%20-%20US1.1%20-%20CT04.png" width="800">
+
+- **CT05** - Validar cadastro de usuário preenchedo no campo nome informações invalidas, deve retornam erro de validação.
+
+  **Situação:** ❌ FALHOU
+  
+  **Evidência:**  
+  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/usuario/US1.1%20-%20CT05.png" width="800">
 
   </details>
 
@@ -249,7 +257,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT01.png" width="800">
 
 - **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação.
   
@@ -257,7 +265,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT02.png" width="800">
 
 - **CT03** - Validar horários disponíveis cadastrado com sucesso.
   
@@ -265,7 +273,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT03.png" width="800">
  
 - **CT04** - Verificar que data e hora não podem ser no passado.
 
@@ -273,7 +281,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT04.png" width="800">
 
 - **CT05** - Validar que não é permitido cadastrar horários duplicados para o mesmo atendente.
 
@@ -281,7 +289,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT05.png" width="800">
 
 - **CT06** - Verificar que o atendente informado esteja cadastrado.
 
@@ -289,7 +297,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT06.png" width="800">
   
 - **CT07** - Validar cadastro de horários sem token informado, deve retornam erro de validação.
 
@@ -297,7 +305,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT07.png" width="800">
 
 - **CT08** - Validar cadastro de horários com token informado invalido, deve retornam erro de validação.
 
@@ -305,7 +313,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT08.png" width="800">  
 
   </details>
 
@@ -318,7 +326,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     **Evidência:**
 
-    <img src="" width="800">  
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.2%20-%20CT01.png" width="800">  
   
   - **CT02** - Verificar possibilidade de filtrar horários por atendente.
 
@@ -326,7 +334,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     **Evidência:**  
   
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.2%20-%20CT02.png" width="800">
 
   </details>
 
@@ -343,7 +351,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:** 
 
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT01.png" width="800">
  
 - **CT02** - Validar que usuários com o tipo diferente de cliente não podem realizar agendamento.
 
@@ -351,7 +359,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT02.png" width="800">
 
 - **CT03** - Verificar que só é possível agendar horários disponíveis.
 
@@ -359,7 +367,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT03.png" width="800">
 
 - **CT04** - Verificar que não é possível agendar datas passadas.
 
@@ -367,7 +375,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT04.png" width="800">
   
 - **CT05** - Validar que não seja permitidos agendamentos duplicados de data e horário para o mesmo atendente.
 
@@ -375,7 +383,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT05.png" width="800">
 
 - **CT06** - Verificar que o atendente informado esteja cadastrado.
 
@@ -383,7 +391,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT06.png" width="800">
 
 - **CT07** - Verificar se os campo obrigatórios não preenchidos retornam erro de validação.
 
@@ -391,7 +399,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">  
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT07.png" width="800">  
 
 - **CT08** - Validar agendamento sem token informado, deve retornam erro de validação.
 
@@ -399,7 +407,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800"> 
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT08.png" width="800"> 
 
 - **CT09** - Validar agendamento com token informado invalido, deve retornam erro de validação.
 
@@ -407,7 +415,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   **Evidência:**  
   
-  <img src="" width="800">   
+  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT09.png" width="800">   
 
   </details>
 
@@ -420,7 +428,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     **Evidência:**
 
-    <img src="" width="800">  
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT01.png" width="800">  
   
   - **CT02** - Validar que usuários com o tipo diferente de cliente não podem consultar os agendamentos.
 
@@ -428,7 +436,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     **Evidência:**  
   
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT02.png" width="800">
 	
   - **CT03** - Validar consulta de agendamento sem token informado, deve retornam erro de validação.
 
@@ -436,7 +444,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     **Evidência:**  
   
-    <img src="" width="800">
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT03.png" width="800">
 
   - **CT04** - Validar consulta de agendamento com token informado invalido, deve retornam erro de validação.
 
@@ -444,6 +452,6 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     **Evidência:**  
   
-    <img src="" width="800">	
+    <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT04.png" width="800">	
 
   </details>
