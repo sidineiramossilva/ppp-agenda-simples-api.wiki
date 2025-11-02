@@ -15,7 +15,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 | 29/10/2025 | Usuários | 6 | 6 | 0 | ✅ Concluido |
 | 31/10/2025 | Atendentes | 6 | 6 | 0 | ✅ Concluido |
 | 01/11/2025 | Clientes | 10 | 10 | 0 | ✅ Concluido |
-|  | Horários Disponíveis | 8 |  |  | ⏳ Pendente |
+| 01/11/2025 | Horários Disponíveis | 9 | 9 | 0 | ✅ Concluido |
 |  | Agendamentos | 11 |  |  | ⏳ Pendente |
 
 ## 🧾 Evidências Detalhadas
@@ -237,3 +237,95 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   </details>
 
 ---
+
+### 🕒 Horários Disponíveis
+
+  <details>
+    <summary><strong>User Story 4.1</strong> - Como prestador quero cadastrar horários disponíveis para atendimento.</summary>
+
+- **CT01** - Validar que usuários com o tipo diferente de prestador não podem cadastrar horários disponíveis.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+
+- **CT03** - Validar horários disponíveis cadastrado com sucesso.
+  
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:** 
+
+  <img src="" width="800">
+ 
+- **CT04** - Verificar que data e hora não podem ser no passado.
+
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:**  
+  
+  <img src="" width="800">
+
+- **CT05** - Validar que não é permitido cadastrar horários duplicados para o mesmo atendente.
+
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:**  
+  
+  <img src="" width="800">
+
+- **CT06** - Verificar que o atendente informado esteja cadastrado.
+
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:**  
+  
+  <img src="" width="800">
+  
+- **CT07** - Validar cadastro de horários sem token informado, deve retornam erro de validação.
+
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:**  
+  
+  <img src="" width="800">
+
+- **CT08** - Validar cadastro de horários com token informado invalido, deve retornam erro de validação.
+
+  **Situação:** ✅ PASSOU
+  
+  **Evidência:**  
+  
+  <img src="" width="800">  
+
+  </details>
+
+  <details>
+    <summary><strong>User Story 4.2</strong> - Como usuário quero consultar horários disponíveis para atendimento.</summary>
+
+  - **CT01** - Validar consulta de horários disponíveis retorna lista correta.
+
+    **Situação:** ✅ PASSOU
+
+    **Evidência:**
+
+    <img src="" width="800">  
+  
+  - **CT02** - Verificar possibilidade de filtrar horários por atendente.
+
+    **Situação:** ✅ PASSOU
+  
+    **Evidência:**  
+  
+    <img src="" width="800">
+
+  </details>
