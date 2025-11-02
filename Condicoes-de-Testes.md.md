@@ -38,7 +38,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que usuários com o tipo diferente de prestador não podem cadastrar atendentes. | 🔴 Alta |
 | CT02 | Verificar se os campos obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar atendente cadastrado com sucesso. | 🟡 Média |
+| CT03 | Validar atendente cadastrado com sucesso. | 🔴 Alta |
 | CT04 | Validar cadastro de atendente sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT05 | Validar cadastro de atendente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
@@ -60,7 +60,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 |----|--------------------------------|-------------|
 | CT01 | Validar que usuários com o tipo diferente de cliente não podem cadastrar atendentes. | 🔴 Alta |
 | CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar cliente cadastrado com sucesso. | 🟡 Média |
+| CT03 | Validar cliente cadastrado com sucesso. | 🔴 Alta |
 | CT04 | Validar cadastro de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
 | CT05 | Validar cadastro de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
@@ -84,16 +84,17 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que apenas prestadores podem cadastrar horários disponíveis. | 🔴 Alta |
-| CT02 | Verificar que data e hora não podem ser no passado. | 🔴 Alta |
-| CT03 | Validar que não é permitido cadastrar horários duplicados para o mesmo atendente. | 🔴 Alta |
-| CT04 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
-| CT05 | Validar cadastro de horários sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT06 | Validar cadastro de horários com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Validar que usuários com o tipo diferente de prestador não podem cadastrar horários disponíveis. | 🔴 Alta |
+| CT02 | Validar horários disponíveis cadastrado com sucesso. | 🔴 Alta |
+| CT03 | Verificar que data e hora não podem ser no passado. | 🔴 Alta |
+| CT04 | Validar que não é permitido cadastrar horários duplicados para o mesmo atendente. | 🔴 Alta |
+| CT05 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
+| CT06 | Validar cadastro de horários sem token informado, deve retornam erro de validação. | 🔴 Alta |
+| CT07 | Validar cadastro de horários com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
 
 ##
 
-### User Story 4.2 - **Como usuário**, quero consultar horários disponíveis de um atendente.
+### User Story 4.2 - **Como usuário**, quero consultar horários disponíveis para atendimento.
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
