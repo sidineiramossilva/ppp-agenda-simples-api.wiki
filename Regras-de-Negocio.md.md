@@ -10,7 +10,7 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 
 ## 🧩 Épicos
 
-### 👤 1. Gestão de Usuários
+### 🧑‍💻 1. Gestão de Usuários
 - Cadastro e autenticação de usuários (prestador, cliente)  
 - Permissões de acesso por tipo de usuário  
 
@@ -32,7 +32,7 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 
 ## 📖 User Stories e Critérios de Aceite
 
-### 👤 Épico 1: Gestão de Usuários
+### 🧑‍💻 Épico 1: Gestão de Usuários
 
 #### **User Story 1.1** - **Como usuário** quero me cadastrar como prestador ou cliente para acessar o sistema.  
 
