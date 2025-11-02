@@ -18,9 +18,9 @@ O escopo define os **módulos e endpoints** que serão testados na API de Agenda
 | **Usuários** | **POST `/login`** → Login de usuário | ✅ Concluido |
 | **Atendentes** | **POST `/atendentes`** → Cadastro de atendente | ✅ Concluido |
 | **Atendentes** | **GET `/atendentes`** → Listar atendentes | ✅ Concluido |
-| **Clientes** | **POST `/clientes`** → Cadastro de cliente | ⏳ Pendete |
-| **Clientes** | **GET `/clientes?id=ID`** → Buscar dados do cliente | ⏳ Pendete |
-| **Horários Disponíveis** | **POST `/horarios`** → Cadastro de horário disponível do atendente | ⏳ Pendente |
-| **Horários Disponíveis** | **GET `/horarios?atendenteId=ID`** → Listar horários disponíveis | ⏳ Pendente |
-| **Agendamentos** | **POST `/agendamentos`** → Cadastro de agendamento | ⏳ Pendente |
-| **Agendamentos** | **GET `/agendamentos`** → Listar agendamentos do cliente | ⏳ Pendente |
+| **Clientes** | **POST `/clientes`** → Cadastro de cliente | ✅ Concluido |
+| **Clientes** | **GET `/clientes?id=ID`** → Buscar dados do cliente | ✅ Concluido |
+| **Horários Disponíveis** | **POST `/horarios`** → Cadastro de horário disponível do atendente | ✅ Concluido |
+| **Horários Disponíveis** | **GET `/horarios?atendenteId=ID`** → Listar horários disponíveis | ✅ Concluido |
+| **Agendamentos** | **POST `/agendamentos`** → Cadastro de agendamento | ✅ Concluido |
+| **Agendamentos** | **GET `/agendamentos`** → Listar agendamentos do cliente | ✅ Concluido |
