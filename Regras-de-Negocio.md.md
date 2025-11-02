@@ -101,7 +101,7 @@ Aqui você encontrará todas as informações relacionadas às **regras de negó
 
 ##
 
-#### **User Story 4.2** - **Como usuário** quero consultar horários disponíveis de um atendente.  
+#### **User Story 4.2** - **Como usuário**, quero consultar horários disponíveis para atendimento.
 
 **Critérios de Aceite:**
 - Retorna **lista de horários disponíveis**.  
