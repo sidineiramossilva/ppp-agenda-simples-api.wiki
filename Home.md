@@ -15,3 +15,5 @@ Abaixo você vai encontrar a documentação completa:
 ➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
 
 ➡️ Acesse a seção [Postman](./postman.md) para visualizar as execuções do testes com relatório de evidências.
+
+➡️ Acesse a seção [Bug](https://github.com/sidineiramossilva/ppp-agenda-simples-api/issues) para visualizar os bugs encontrados durante os testes.
