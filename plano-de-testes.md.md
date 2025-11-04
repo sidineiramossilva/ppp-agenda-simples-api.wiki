@@ -172,6 +172,6 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
 | CT01 | Consultar apenas seus próprios agendamentos | 200 - Apresentar a lista dos seu agendamentos | API |
-| CT02 | Cadastrar agendamento com token de prestador | 403 - Acesso permitido apenas para cliente | API |
+| CT02 | Consultar agendamento com token de prestador | 403 - Acesso permitido apenas para cliente | API |
 | CT03 | Consultar agendamento sem token informado | 401 - Token não fornecido | API  |
 | CT04 | Consultar agendamento com token informado inválido | 403 - Token inválido ou expirado | API  |
