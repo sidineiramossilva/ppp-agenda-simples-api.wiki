@@ -422,7 +422,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT01.png" width="800">  
   
-  - **CT02** - Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
+  - **CT02** - Consultar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
 
     **Situação:** ✅ PASSOU
   
