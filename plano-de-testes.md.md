@@ -99,7 +99,7 @@ US2.2 - Como usuário quero consultar a lista de atendentes disponíveis.
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
-| CT01 | Consultar lista de atendentes cadastros | 200 - Apresentar a lista de atendentes. | API |
+| CT01 | Consultar lista de atendentes cadastros | 200 - Apresentar a lista de atendentes | API |
 
 ##
 
@@ -119,7 +119,7 @@ US3.2 - Como cliente quero consultar meus dados cadastrados.
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
-| CT01 | Consultar cliente cadastrado | 200 - Apresentar os dados do cliente. | API |
+| CT01 | Consultar cliente cadastrado | 200 - Apresentar os dados do cliente | API |
 | CT02 | Consultar cliente com token de prestador | 403 - Acesso permitido apenas para cliente | API  |
 | CT03 | Consultar cliente não cadastrado | 404 - Cliente não encontrado | API |
 | CT04 | Consultar cliente sem token informado | 401 - Token não fornecido | API  |
@@ -155,7 +155,7 @@ US5.1 - Como cliente quero agendar um horário disponível com um atendente.
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
-| CT01 | Cadastrar agendamento | 201 - Agendamento cadastrado com sucesso. | API |
+| CT01 | Cadastrar agendamento | 201 - Agendamento cadastrado com sucesso | API |
 | CT02 | Cadastrar agendamento com token de prestador | 403 - Acesso permitido apenas para cliente | API |
 | CT03 | Cadastrar agendamento apenas de horários disponíveis | 400 - Horário não disponível para este atendente | API |
 | CT04 | Cadastrar agendamento com data no passado | 400 - Não é permitido agendar em datas passadas | API |
