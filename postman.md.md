@@ -25,7 +25,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 1.1</strong> - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.</summary>
 
-- **CT01** - Validar cadastro de usuário com nome, senha e tipo prestador ou cliente, deve cadastrado com sucesso. 
+- **CT01** - Cadastrar usuário com nome, senha e tipo prestador ou cliente, deve retornar 201 - Usuário cadastrado com sucesso
   
   **Situação:** ✅ PASSOU
   
@@ -33,7 +33,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT01.png" width="800">
  
-- **CT02** - Verificar se o sistema impede cadastro de usuários duplicados com mesmo nome.
+- **CT02** - Cadastrar usuário com nome já utilizado, deve retornar 409 - Usuário já existe
 
   **Situação:** ✅ PASSOU 
   
@@ -41,7 +41,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT02.png" width="800">
 
-- **CT03** - Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação.
+- **CT03** - Cadastrar usuário sem os campos obrigatórios preenchidos, deve retornar 400 - Campos obrigatórios nome, senha e tipo (prestador ou cliente)
 
   **Situação:** ✅ PASSOU 
   
@@ -49,15 +49,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.1%20-%20CT03.png" width="800">
 
-- **CT04** - Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação.
-
-  **Situação:** ✅ PASSOU 
-  
-  **Evidência:**  
-  
-  <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Usuario%20-%20US1.1%20-%20CT04.png" width="800">
-
-- **CT05** - Validar cadastro de usuário preenchendo no campo nome injeção de código, deve retornam erro de validação.
+- **CT04** - Cadastrar usuário usando no campo nome injeção de código, deve retornar 400 - Usuário não cadastrado
 
   **Situação:** ❌ FALHOU
   
@@ -70,7 +62,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 1.2</strong> - Como usuário quero realizar login para acessar funcionalidades protegidas.</summary>
 
-  - **CT01** - Validar login com nome e senha válidos se retorna token JWT. 
+  - **CT01** - Fazer login com nome e senha válidos, dever retornar 200 - Login realizado com sucesso 
 
     **Situação:** ✅ PASSOU
 
@@ -78,7 +70,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/4e091e87c2bf40a1484f6ae0dc18e31c9c53a184/evidencias-postman/Usuario%20-%20US1.2%20-%20CT01.png" width="800">  
   
-  - **CT02** - Validar login com nome ou senha inválidos se retorna mensagem de erro.
+  - **CT02** - Fazer login com nome ou senha inválidos, deve retornar 401 - Usuário ou senha inválidos
 
     **Situação:** ✅ PASSOU 
   
@@ -95,7 +87,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 2.1</strong> - Como prestador quero cadastrar atendentes para disponibilizar serviços.</summary>
 
-  - **CT01** - Validar que usuários com o tipo diferente de prestador não podem cadastrar atendentes. 
+  - **CT01** - Cadastrar atendente com token de cliente, dever retornar 403 - Acesso permitido apenas para prestador 
 
     **Situação:** ✅ PASSOU
 
@@ -103,7 +95,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT01.png" width="800">
 
-  - **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação. 
+  - **CT02** - Cadastrar atendente sem os campos obrigatórios preenchidos, deve retornar 400 - Campo nome obrigatório
 
     **Situação:** ✅ PASSOU
 
@@ -111,7 +103,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT02.png" width="800">
 
-  - **CT03** - Validar atendente cadastrado com sucesso. 
+  - **CT03** - Cadastrar atendente, dever retornar 201 - Atendente cadastrado com sucesso
 
     **Situação:** ✅ PASSOU
 
@@ -119,7 +111,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT03.png" width="800">
 
-  - **CT04** - Validar cadastro de atendente sem token informado, deve retornam erro de validação. 
+  - **CT04** - Cadastrar atendente sem token informado, deve retornar 401 - Token não fornecido
 
     **Situação:** ✅ PASSOU
 
@@ -127,7 +119,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/497a0887db48efd99a877d847310d2759665a96e/evidencias-postman/Atendente%20-%20US2.1%20-%20CT04.png" width="800">
 
-  - **CT05** - Validar cadastro de atendente com token informado invalido, deve retornam erro de validação.
+  - **CT05** - Cadastrar atendente com token informado inválido, dever retornar 403 - Token inválido ou expirado
 
     **Situação:** ✅ PASSOU
 
@@ -140,7 +132,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 2.2</strong> - Como usuário quero consultar a lista de atendentes disponíveis.</summary>
 
-  - **CT01** - Verificar se é possível consultar lista completa de atendentes. 
+  - **CT01** - Consultar lista de atendentes cadastros, deve retornar 200 - Apresentar a lista de atendentes
 
     **Situação:** ✅ PASSOU
 
@@ -157,7 +149,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 <details>
     <summary><strong>User Story 3.1</strong> - Como cliente quero cadastrar meus dados para agendar serviços.</summary>
 
-- **CT01** - Validar que usuários com o tipo diferente de cliente não podem cadastrar atendentes.
+- **CT01** - Cadastrar cliente com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
   
   **Situação:** ✅ PASSOU
   
@@ -165,7 +157,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT01.png" width="800">
 
-- **CT02** - Verificar se os campo obrigatórios não preenchidos retornam erro de validação.
+- **CT02** - Cadastrar cliente sem os campos obrigatórios preenchidos, deve retornar 400 - Campo nome obrigatório nome e telefone
   
   **Situação:** ✅ PASSOU
   
@@ -173,7 +165,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT02.png" width="800">
 
-- **CT03** - Validar cliente cadastrado com sucesso.
+- **CT03** - Cadastrar cliente, deve retornar 201 - Cliente cadastrado com sucesso
   
   **Situação:** ✅ PASSOU
   
@@ -181,7 +173,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT03.png" width="800">
 
-- **CT04** - Validar cadastro de cliente sem token informado, deve retornam erro de validação.
+- **CT04** - Cadastrar cliente sem token informado, deve retornar 401 - Token não fornecido
   
   **Situação:** ✅ PASSOU
   
@@ -189,7 +181,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.1%20-%20CT04.png" width="800">
 
-- **CT05** - Validar cadastro de cliente com token informado invalido, deve retornam erro de validação.
+- **CT05** - Cadastrar cliente com token informado inválido, 403 - Token inválido ou expirado
   
   **Situação:** ✅ PASSOU
   
@@ -202,7 +194,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 3.2</strong> - Como cliente quero consultar meus dados cadastrados.</summary>
 
-  - **CT01** - Validar que usuários do tipo cliente podem consultar os dados do cliente.
+  - **CT01** - Consultar cliente cadastrado, deve retornar 200 - Apresentar os dados do cliente
 
     **Situação:** ✅ PASSOU
 
@@ -210,7 +202,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT01.png" width="800">
 
-  - **CT02** - Validar que usuários com o tipo diferente de cliente não podem consultar os dados do cliente.
+  - **CT02** - Consultar cliente com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
 
     **Situação:** ✅ PASSOU
 
@@ -218,7 +210,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT02.png" width="800">
 
-  - **CT03** - Verificar retorno de erro quando cliente não existe.
+  - **CT03** - Consultar cliente não cadastrado, deve retornar 404 - Cliente não encontrado
 
     **Situação:** ✅ PASSOU
 
@@ -226,7 +218,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8b7176f73f105f64971ffc92aed34a64798269e4/evidencias-postman/cliente/US3.2%20-%20CT03.png" width="800">
 
-  - **CT04** - Validar consulta de cliente sem token informado, deve retornam erro de validação.
+  - **CT04** - Consultar cliente sem token informado, deve retornar 401 - Token não fornecido
   
     **Situação:** ✅ PASSOU
   
@@ -234,7 +226,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/b10a9a7e393097543f84643b09381c65cfabeae3/evidencias-postman/cliente/US3.2%20-%20CT04.png" width="800">
 
-  - **CT05** - Validar consulta de cliente com token informado invalido, deve retornam erro de validação.
+  - **CT05** - Consultar cliente com token informado inválido, deve retornar 403 - Token inválido ou expirado
   
     **Situação:** ✅ PASSOU
   
@@ -251,7 +243,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 4.1</strong> - Como prestador quero cadastrar horários disponíveis para atendimento.</summary>
 
-- **CT01** - Validar que usuários com o tipo diferente de prestador não podem cadastrar horários disponíveis.
+- **CT01** - Cadastrar horários com token de cliente, deve retornar 403 - Acesso permitido apenas para prestador
   
   **Situação:** ✅ PASSOU
   
@@ -259,7 +251,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT01.png" width="800">
 
-- **CT02** - Verificar se os campos obrigatórios não preenchidos retornam erro de validação.
+- **CT02** - Cadastrar horário sem os campos obrigatórios preenchidos, deve retornar 400 - Campo obrigatório atendeID, data e hora
   
   **Situação:** ✅ PASSOU
   
@@ -267,7 +259,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT02.png" width="800">
 
-- **CT03** - Validar horários disponíveis cadastrado com sucesso.
+- **CT03** - Cadastrar horário, deve retornar 201 - Horário cadastrado com sucesso
   
   **Situação:** ✅ PASSOU
   
@@ -275,7 +267,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT03.png" width="800">
  
-- **CT04** - Verificar que data e hora não podem ser no passado.
+- **CT04** - Cadastrar horário com data no passado, deve retornar 400 - Não é permitido cadastrar horários em datas passadas
 
   **Situação:** ✅ PASSOU
   
@@ -283,7 +275,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT04.png" width="800">
 
-- **CT05** - Validar que não é permitido cadastrar horários duplicados para o mesmo atendente.
+- **CT05** - Cadastrar horário duplicado para o mesmo atendente, deve retornar 409 - Horário já cadastrado para este atendente
 
   **Situação:** ✅ PASSOU
   
@@ -291,7 +283,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT05.png" width="800">
 
-- **CT06** - Verificar que o atendente informado esteja cadastrado.
+- **CT06** - Cadastrar horário para atendente não cadastrado, deve retornar 404 - Atendente não encontrado
 
   **Situação:** ✅ PASSOU
   
@@ -299,7 +291,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT06.png" width="800">
   
-- **CT07** - Validar cadastro de horários sem token informado, deve retornam erro de validação.
+- **CT07** - Cadastrar horários sem token informado, deve retornar 401 - Token não fornecido
 
   **Situação:** ✅ PASSOU
   
@@ -307,7 +299,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.1%20-%20CT07.png" width="800">
 
-- **CT08** - Validar cadastro de horários com token informado invalido, deve retornam erro de validação.
+- **CT08** - Cadastrar horários com token informado inválido, deve retornar 403 - Token inválido ou expirado
 
   **Situação:** ✅ PASSOU
   
@@ -320,7 +312,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 4.2</strong> - Como usuário quero consultar horários disponíveis para atendimento.</summary>
 
-  - **CT01** - Validar consulta de horários disponíveis retorna lista correta.
+  - **CT01** - Consultar horários, deve retornar 200 - Apresentar a lista de horários
 
     **Situação:** ✅ PASSOU
 
@@ -328,7 +320,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/horarios-disponiveis/US4.2%20-%20CT01.png" width="800">  
   
-  - **CT02** - Verificar possibilidade de filtrar horários por atendente.
+  - **CT02** - Consultar horários por atendente, deve retornar 200 - Apresentar a lista de horários do atendente
 
     **Situação:** ✅ PASSOU
   
@@ -345,7 +337,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 5.1</strong> - Como cliente quero agendar um horário disponível com um atendente.</summary>
 
-- **CT01** - Validar agendamento realizado com sucesso.
+- **CT01** - Cadastrar agendamento, deve retornar 201 - Agendamento cadastrado com sucesso
   
   **Situação:** ✅ PASSOU
   
@@ -353,7 +345,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT01.png" width="800">
  
-- **CT02** - Validar que usuários com o tipo diferente de cliente não podem realizar agendamento.
+- **CT02** - Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
 
   **Situação:** ✅ PASSOU
   
@@ -361,7 +353,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT02.png" width="800">
 
-- **CT03** - Verificar que só é possível agendar horários disponíveis.
+- **CT03** - Cadastrar agendamento apenas de horários disponíveis, deve retornar 400 - Horário não disponível para este atendente
 
   **Situação:** ✅ PASSOU
   
@@ -369,7 +361,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT03.png" width="800">
 
-- **CT04** - Verificar que não é possível agendar datas passadas.
+- **CT04** - Cadastrar agendamento com data no passado, deve retornar 400 - Não é permitido agendar em datas passadas
 
   **Situação:** ✅ PASSOU
   
@@ -377,7 +369,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT04.png" width="800">
   
-- **CT05** - Validar que não seja permitidos agendamentos duplicados de data e horário para o mesmo atendente.
+- **CT05** - Cadastrar agendamento duplicados de data e hora para o mesmo atendente, deve retornar 409 - Já existe agendamento para este atendente ou cliente neste horário
 
   **Situação:** ✅ PASSOU
   
@@ -385,7 +377,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT05.png" width="800">
 
-- **CT06** - Verificar que o atendente informado esteja cadastrado.
+- **CT06** - Cadastrar agendamento para atendente não cadastrado, deve retornar 404 - Atendente não encontrado
 
   **Situação:** ✅ PASSOU
   
@@ -393,7 +385,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT06.png" width="800">
 
-- **CT07** - Verificar se os campo obrigatórios não preenchidos retornam erro de validação.
+- **CT07** - Cadastrar agendamento sem os campo obrigatórios preenchidos, deve retornar 400 - Campo obrigatório atendeID, data e hora
 
   **Situação:** ✅ PASSOU
   
@@ -401,7 +393,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT07.png" width="800">  
 
-- **CT08** - Validar agendamento sem token informado, deve retornam erro de validação.
+- **CT08** - Cadastrar agendamento sem token informado, deve retornar 401 - Token não fornecido
 
   **Situação:** ✅ PASSOU
   
@@ -409,7 +401,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
   <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.1%20-%20CT08.png" width="800"> 
 
-- **CT09** - Validar agendamento com token informado invalido, deve retornam erro de validação.
+- **CT09** - Cadastrar agendamento com token informado inválido, deve retornar 403 - Token inválido ou expirado
 
   **Situação:** ✅ PASSOU
   
@@ -422,7 +414,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   <details>
     <summary><strong>User Story 5.2</strong> - Como cliente quero consultar meus agendamentos realizados.</summary>
 
-  - **CT01** - Validar que cliente pode consultar apenas seus próprios agendamentos.
+  - **CT01** - Consultar apenas seus próprios agendamentos, deve retornar 200 - Apresentar a lista dos seu agendamentos
 
     **Situação:** ✅ PASSOU
 
@@ -430,7 +422,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT01.png" width="800">  
   
-  - **CT02** - Validar que usuários com o tipo diferente de cliente não podem consultar os agendamentos.
+  - **CT02** - Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente
 
     **Situação:** ✅ PASSOU
   
@@ -438,7 +430,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT02.png" width="800">
 	
-  - **CT03** - Validar consulta de agendamento sem token informado, deve retornam erro de validação.
+  - **CT03** - Consultar agendamento sem token informado, deve retornar 401 - Token não fornecido
 
     **Situação:** ✅ PASSOU
   
@@ -446,7 +438,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
   
     <img src="https://github.com/sidineiramossilva/ppp-agenda-simples-api/blob/8e35e87b889d61d86a84dbfed51f35a8674b4b1a/evidencias-postman/agendamento/US5.2%20-%20CT03.png" width="800">
 
-  - **CT04** - Validar consulta de agendamento com token informado invalido, deve retornam erro de validação.
+  - **CT04** - Consultar agendamento com token informado inválido, deve retornar 403 - Token inválido ou expirado
 
     **Situação:** ✅ PASSOU 
   
