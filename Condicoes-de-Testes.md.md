@@ -14,11 +14,10 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição  | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar cadastro de usuário com nome, senha e tipo prestador ou cliente, deve cadastrado com sucesso. | 🔴 Alta |
-| CT02 | Verificar se o sistema impede cadastro de usuários duplicados com mesmo nome. | 🔴 Alta |
-| CT03 | Verificar se os campos obrigatórios não preenchidos deve retornam erro de validação. | 🔴 Alta |
-| CT04 | Validar cadastro de usuário preenchedo no campo tipo qualquer informação diferente de prestador ou cliente, deve retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar cadastro de usuário preenchedo no campo nome informações invalidas, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Cadastrar usuário com nome, senha e tipo prestador ou cliente, deve retornar 201 - Usuário cadastrado com sucesso | 🔴 Alta |
+| CT02 | Cadastrar usuário com nome já utilizado, deve retornar 409 - Usuário já existe | 🔴 Alta |
+| CT03 | Cadastrar usuário sem os campos obrigatórios preenchidos, deve retornar 400 - Campos obrigatórios nome, senha e tipo (prestador ou cliente) | 🔴 Alta |
+| CT04 | Cadastrar usuário usando no campo nome injeção de código, deve retornar 400 - Usuário não cadastrado | 🔴 Alta |
 
 ##
 
@@ -26,8 +25,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição da Condição de Teste | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar login com nome e senha válidos se retorna token JWT. | 🔴 Alta |
-| CT02 | Validar login com nome ou senha inválidos se retorna mensagem de erro. | 🔴 Alta |
+| CT01 | Fazer login com nome e senha válidos, dever retornar 200 - Login realizado com sucesso  | 🔴 Alta |
+| CT02 | Fazer login com nome ou senha inválidos, deve retornar 401 - Usuário ou senha inválidos | 🔴 Alta |
 
 ##
 
@@ -37,11 +36,11 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que usuários com o tipo diferente de prestador não podem cadastrar atendentes. | 🔴 Alta |
-| CT02 | Verificar se os campos obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar atendente cadastrado com sucesso. | 🔴 Alta |
-| CT04 | Validar cadastro de atendente sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar cadastro de atendente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Cadastrar atendente com token de cliente, dever retornar 403 - Acesso permitido apenas para prestador | 🔴 Alta |
+| CT02 | Cadastrar atendente sem os campos obrigatórios preenchidos, deve retornar 400 - Campo nome obrigatório | 🔴 Alta |
+| CT03 | Cadastrar atendente, dever retornar 201 - Atendente cadastrado com sucesso | 🔴 Alta |
+| CT04 | Cadastrar atendente sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT05 | Cadastrar atendente com token informado inválido, dever retornar 403 - Token inválido ou expirado | 🔴 Alta |
 
 ##
 
@@ -49,7 +48,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Verificar se é possível consultar lista completa de atendentes. | 🔴 Alta |
+| CT01 | Consultar lista de atendentes cadastros, deve retornar 200 - Apresentar a lista de atendentes | 🔴 Alta |
 
 ##
 
@@ -59,11 +58,11 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que usuários com o tipo diferente de cliente não podem cadastrar atendentes. | 🔴 Alta |
-| CT02 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT03 | Validar cliente cadastrado com sucesso. | 🔴 Alta |
-| CT04 | Validar cadastro de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar cadastro de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Cadastrar cliente com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🔴 Alta |
+| CT02 | Cadastrar cliente sem os campos obrigatórios preenchidos, deve retornar 400 - Campo nome obrigatório nome e telefone | 🔴 Alta |
+| CT03 | Cadastrar cliente, deve retornar 201 - Cliente cadastrado com sucesso | 🔴 Alta |
+| CT04 | Cadastrar cliente sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT05 | Cadastrar cliente com token informado inválido, 403 - Token inválido ou expirado | 🔴 Alta |
 
 ##
 
@@ -71,11 +70,11 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que usuários do tipo cliente podem consultar os dados do cliente. | 🔴 Alta |
-| CT02 | Validar que usuários com o tipo diferente de cliente não podem consultar os dados do cliente. | 🔴 Alta |
-| CT03 | Verificar retorno de erro quando cliente não existe. | 🔴 Alta |
-| CT04 | Validar consulta de cliente sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT05 | Validar consulta de cliente com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Consultar cliente cadastrado, deve retornar 200 - Apresentar os dados do cliente | 🔴 Alta |
+| CT02 | Consultar cliente com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🔴 Alta |
+| CT03 | Consultar cliente não cadastrado, deve retornar 404 - Cliente não encontrado | 🔴 Alta |
+| CT04 | Consultar cliente sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT05 | Consultar cliente com token informado inválido, deve retornar 403 - Token inválido ou expirado | 🔴 Alta |
 
 ---
 
@@ -85,13 +84,14 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que usuários com o tipo diferente de prestador não podem cadastrar horários disponíveis. | 🔴 Alta |
-| CT02 | Validar horários disponíveis cadastrado com sucesso. | 🔴 Alta |
-| CT03 | Verificar que data e hora não podem ser no passado. | 🔴 Alta |
-| CT04 | Validar que não é permitido cadastrar horários duplicados para o mesmo atendente. | 🔴 Alta |
-| CT05 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
-| CT06 | Validar cadastro de horários sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT07 | Validar cadastro de horários com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Cadastrar horários com token de cliente, deve retornar 403 - Acesso permitido apenas para prestador | 🔴 Alta |
+| CT02 | Cadastrar horário sem os campos obrigatórios preenchidos, deve retornar 400 - Campo obrigatório atendeID, data e hora | 🔴 Alta |
+| CT03 | Cadastrar horário, deve retornar 201 - Horário cadastrado com sucesso | 🔴 Alta |
+| CT04 | Cadastrar horário com data no passado, deve retornar 400 - Não é permitido cadastrar horários em datas passadas | 🔴 Alta |
+| CT05 | Cadastrar horário duplicado para o mesmo atendente, deve retornar 409 - Horário já cadastrado para este atendente | 🔴 Alta |
+| CT06 | Cadastrar horário para atendente não cadastrado, deve retornar 404 - Atendente não encontrado | 🔴 Alta |
+| CT07 | Cadastrar horários sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT08 | Cadastrar horários com token informado inválido, deve retornar 403 - Token inválido ou expirado | 🔴 Alta |
 
 ##
 
@@ -99,8 +99,8 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar consulta de horários disponíveis retorna lista correta. | 🔴 Alta |
-| CT02 | Verificar possibilidade de filtrar horários por atendente. | 🟡 Média |
+| CT01 | Consultar horários, deve retornar 200 - Apresentar a lista de horários | 🟡 Média |
+| CT02 | Consultar horários por atendente, deve retornar 200 - Apresentar a lista de horários do atendente | 🟡 Média |
 
 ---
 
@@ -110,15 +110,15 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar agendamento realizado com sucesso. | 🔴 Alta |
-| CT02 | Validar que usuários com o tipo diferente de cliente não podem realizar agendamento. | 🔴 Alta |
-| CT03 | Verificar que só é possível agendar horários disponíveis. | 🔴 Alta |
-| CT04 | Verificar que não é possível agendar datas passadas. | 🔴 Alta |
-| CT05 | Validar que não seja permitidos agendamentos duplicados de data e horário para o mesmo atendente. | 🔴 Alta |
-| CT06 | Verificar que o atendente informado esteja cadastrado. | 🔴 Alta |
-| CT07 | Verificar se os campo obrigatórios não preenchidos retornam erro de validação. | 🔴 Alta |
-| CT08 | Validar agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT09 | Validar agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Cadastrar agendamento, deve retornar 201 - Agendamento cadastrado com sucesso | 🔴 Alta |
+| CT02 | Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🔴 Alta |
+| CT03 | Cadastrar agendamento apenas de horários disponíveis, deve retornar 400 - Horário não disponível para este atendente | 🔴 Alta |
+| CT04 | Cadastrar agendamento com data no passado, deve retornar 400 - Não é permitido agendar em datas passadas | 🔴 Alta |
+| CT05 | Cadastrar agendamento duplicados de data e hora para o mesmo atendente, deve retornar 409 - Já existe agendamento para este atendente ou cliente neste horário | 🔴 Alta |
+| CT06 | Cadastrar agendamento para atendente não cadastrado, deve retornar 404 - Atendente não encontrado | 🔴 Alta |
+| CT07 | Cadastrar agendamento sem os campo obrigatórios preenchidos, deve retornar 400 - Campo obrigatório atendeID, data e hora | 🔴 Alta |
+| CT08 | Cadastrar agendamento sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT09 | Cadastrar agendamento com token informado inválido, deve retornar 403 - Token inválido ou expirado | 🔴 Alta |
 
 ##
 
@@ -126,7 +126,7 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
-| CT01 | Validar que cliente pode consultar apenas seus próprios agendamentos. | 🔴 Alta |
-| CT02 | Validar que usuários com o tipo diferente de cliente não podem consultar os agendamentos. | 🟡 Média |
-| CT03 | Validar consulta de agendamento sem token informado, deve retornam erro de validação. | 🔴 Alta |
-| CT04 | Validar consulta de agendamento com token informado invalido, deve retornam erro de validação. | 🔴 Alta |
+| CT01 | Consultar apenas seus próprios agendamentos, deve retornar 200 - Apresentar a lista dos seu agendamentos | 🔴 Alta |
+| CT02 | Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🟡 Média |
+| CT03 | Consultar agendamento sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
+| CT04 | Consultar agendamento com token informado inválido, deve retornar 403 - Token inválido ou expirado | 🔴 Alta |
