@@ -127,6 +127,6 @@ A API foi desenvolvido para permitir o agendamento de horários entre **clientes
 | ID | Descrição | Prioridade |
 |----|--------------------------------|-------------|
 | CT01 | Consultar apenas seus próprios agendamentos, deve retornar 200 - Apresentar a lista dos seu agendamentos | 🔴 Alta |
-| CT02 | Cadastrar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🟡 Média |
+| CT02 | Consultar agendamento com token de prestador, deve retornar 403 - Acesso permitido apenas para cliente | 🟡 Média |
 | CT03 | Consultar agendamento sem token informado, deve retornar 401 - Token não fornecido | 🔴 Alta |
 | CT04 | Consultar agendamento com token informado inválido, deve retornar 403 - Token inválido ou expirado | 🔴 Alta |
