@@ -15,7 +15,7 @@ Os testes foram realizados utilizando a ferramenta Postman, seguindo as condiç�
 | 29/10/2025 | Usuários | 6 | 5 | 1 | ✅ Concluido |
 | 31/10/2025 | Atendentes | 6 | 6 | 0 | ✅ Concluido |
 | 01/11/2025 | Clientes | 10 | 10 | 0 | ✅ Concluido |
-| 01/11/2025 | Horários Disponíveis | 9 | 9 | 0 | ✅ Concluido |
+| 01/11/2025 | Horários Disponíveis | 10 | 10 | 0 | ✅ Concluido |
 | 01/11/2025 | Agendamentos | 13 | 13 | 0 | ✅ Concluido |
 
 ## 🧾 Evidências Detalhadas
