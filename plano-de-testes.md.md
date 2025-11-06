@@ -6,7 +6,7 @@
   </a>
 </p>
 
-## Épico e Estimativa Geral de Esforço em Testes
+## 🧩 Épico e Estimativa Geral de Esforço em Testes
 
 | Épico | Esforço |
 |---------|-------------|
@@ -16,7 +16,7 @@
 | Gestão de Horários Disponíveis | Médio |
 | Gestão de Agendamentos | Alto |
 
-## User Stories e Estimativa de Esforço em Testes
+## 📖 User Stories e Estimativa de Esforço em Testes
 
 🧑‍💻 Épico 1: Gestão de Usuários
 
@@ -61,7 +61,7 @@
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente. | Alto |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados. | Médio |
 
-## Condições de Testes e Camadas
+## ⚙️ Condições de Testes e Camadas
 
 US 1.1 - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.
 
@@ -176,7 +176,7 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | CT03 | Consultar agendamento sem token informado | 401 - Token não fornecido | API  |
 | CT04 | Consultar agendamento com token informado inválido | 403 - Token inválido ou expirado | API  |
 
-## Automação de Testes
+## 🤖 Automação de Testes
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
@@ -191,7 +191,7 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente | Agendamento cadastrado com sucesso | API |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados | Consulta realizada com sucesso | API |
 
-## Mapeamento dos Dados de Teste
+## 🗂️ Mapeamento dos Dados de Teste
 
 | Dado | Tipo | Responsável | Status |
 |------|------|-------------|--------|
