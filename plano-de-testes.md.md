@@ -1,4 +1,4 @@
-# 🧪 Plano e Estratégia de Testes Adaptada
+# 🧪 Plano de Testes
 
 <p align="leght">
   <a href="Home">
@@ -6,7 +6,7 @@
   </a>
 </p>
 
-## 1. Épico e Estimativa Geral de Esforço em Testes
+## Épico e Estimativa Geral de Esforço em Testes
 
 | Épico | Esforço |
 |---------|-------------|
@@ -16,7 +16,7 @@
 | Gestão de Horários Disponíveis | Médio |
 | Gestão de Agendamentos | Alto |
 
-## 2. User Stories e Estimativa de Esforço em Testes
+## User Stories e Estimativa de Esforço em Testes
 
 🧑‍💻 Épico 1: Gestão de Usuários
 
@@ -61,7 +61,7 @@
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente. | Alto |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados. | Médio |
 
-## 3. Condições de Testes e Camadas
+## Condições de Testes e Camadas
 
 US 1.1 - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.
 
@@ -175,3 +175,25 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | CT02 | Consultar agendamento com token de prestador | 403 - Acesso permitido apenas para cliente | API |
 | CT03 | Consultar agendamento sem token informado | 401 - Token não fornecido | API  |
 | CT04 | Consultar agendamento com token informado inválido | 403 - Token inválido ou expirado | API  |
+
+## Automação de Testes
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|--------------------|--------|
+| US1.1 | Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema | Usuário cadastrado com sucesso | API |
+| US1.2 | Como usuário quero realizar login para acessar funcionalidades protegidas | Login realizado com sucesso | API |
+| US2.1 | Como prestador quero cadastrar atendentes para disponibilizar serviços | Atendente cadastrado com sucesso | API |
+| US2.2 | Como usuário quero consultar a lista de atendentes disponíveis | Consulta realizada com sucesso | API |
+| US3.1 | Como cliente quero cadastrar meus dados para agendar serviços | Cliente cadastrado com sucesso | API |
+| US3.2 | Como cliente quero consultar meus dados cadastrados | Consulta realizada com sucesso | API |
+| US4.1 | Como prestador quero cadastrar horários disponíveis para atendimento | Horário cadastrado com sucesso | API |
+| US4.2 | Como usuário quero consultar horários disponíveis para atendimento | Consulta realizada com sucesso | API |
+| US5.1 | Como cliente quero agendar um horário disponível com um atendente | Agendamento cadastrado com sucesso | API |
+| US5.2 | Como cliente quero consultar meus agendamentos realizados | Consulta realizada com sucesso | API |
+
+## Mapeamento dos Dados de Teste
+
+| Dado | Tipo | Responsável | Status |
+|------|------|-------------|--------|
+| Testes Manuais | API/Swagger | Sidinei Silva | Concluido |
+| Testes Automatizados | API/Swagger | Sidinei Silva | Concluido |
