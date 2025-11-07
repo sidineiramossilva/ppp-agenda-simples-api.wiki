@@ -10,7 +10,7 @@ Abaixo você vai encontrar a documentação completa:
 
 ➡️ Acesse a seção [Swagger](./swagger.md) para visualizar a documentação detalhada de como utilizar.
 
-➡️ Acesse a seção [Plano de Testes](./plano-de-testes.md) para visualizar o escopo.
+➡️ Acesse a seção [Plano de Testes](./plano-de-testes.md) para visualizar a estratégia e o escopo.
 
 ➡️ Acesse a seção [Condições de Testes](./Condicoes-de-Testes.md) para visualizar os requisitos testados.
 
