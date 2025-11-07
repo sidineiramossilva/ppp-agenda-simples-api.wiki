@@ -18,7 +18,7 @@ Baseado na ISO-29119-3
 | Gestão de Horários Disponíveis | Médio |
 | Gestão de Agendamentos | Alto |
 
-## 📖 User Stories e Estimativa de Esforço em Testes
+## 2. User Stories e Estimativa de Esforço em Testes
 
 🧑‍💻 Épico 1: Gestão de Usuários
 
@@ -63,7 +63,7 @@ Baseado na ISO-29119-3
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente. | Alto |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados. | Médio |
 
-## 2. Condições de Testes e Camadas
+## 3. Condições de Testes e Camadas
 
 US 1.1 - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.
 
