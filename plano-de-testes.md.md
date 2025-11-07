@@ -210,3 +210,9 @@ Testar os verbos HTTP (POST e GET) para validar o comportamento dos endpoints.
 |------|------|-------------|--------|
 | Testes Manuais | API/Swagger | Sidinei Silva | Concluido |
 | Testes Automatizados | API/Swagger | Sidinei Silva | Concluido |
+
+## 8. Defeitos Conhecidos
+
+| ID | Defeito | Camada |
+|----|---------|--------|
+|    |         |        |
