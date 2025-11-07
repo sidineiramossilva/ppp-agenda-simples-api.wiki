@@ -1,4 +1,4 @@
-# 🧪 Plano de Testes
+# 🧪 Plano e Estratégia de Testes Adaptada
 
 <p align="leght">
   <a href="Home">
@@ -6,7 +6,9 @@
   </a>
 </p>
 
-## 🧩 Épico e Estimativa Geral de Esforço em Testes
+Baseado na ISO-29119-3
+
+## 1. Épico e Estimativa Geral de Esforço em Testes
 
 | Épico | Esforço |
 |---------|-------------|
@@ -61,7 +63,7 @@
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente. | Alto |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados. | Médio |
 
-## ⚙️ Condições de Testes e Camadas
+## 2. Condições de Testes e Camadas
 
 US 1.1 - Como usuário quero me cadastrar como prestador ou cliente para acessar o sistema.
 
@@ -176,7 +178,18 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | CT03 | Consultar agendamento sem token informado | 401 - Token não fornecido | API  |
 | CT04 | Consultar agendamento com token informado inválido | 403 - Token inválido ou expirado | API  |
 
-## 🤖 Automação de Testes
+## 4. Missões de Teste Exploratório
+
+Testar os verbos HTTP (POST e GET) para validar o comportamento dos endpoints.
+
+## 5. Testes Não-Funcionais
+
+| Tipo | Teste | Resultado Esperado |
+|------|-------|--------------------|
+| Segurança | O sistema deve usar tokens JWT para autenticação | O sistema autentica usuários por meio de tokens JWT válidos e rejeita tokens expirados ou inválidos |
+| Carga | Testar como o login se comporta em um pico de 500 acessos simultâneos | O sistema mantém estabilidade e respostas corretas, sem falhas ou degradação significativa. |
+
+## 6. Automação de Testes
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|--------------------|--------|
@@ -191,7 +204,7 @@ US5.2 - Como cliente quero consultar meus agendamentos realizados.
 | US5.1 | Como cliente quero agendar um horário disponível com um atendente | Agendamento cadastrado com sucesso | API |
 | US5.2 | Como cliente quero consultar meus agendamentos realizados | Consulta realizada com sucesso | API |
 
-## 🗂️ Mapeamento dos Dados de Teste
+## 7. Mapeamento dos Dados de Teste
 
 | Dado | Tipo | Responsável | Status |
 |------|------|-------------|--------|
