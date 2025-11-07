@@ -6,5 +6,5 @@
 
 ➡️ Acesse a seção [Testes Automatizados API](./testes-automatizados-api.md) para visualizar as execuções do testes com relatório de evidências.
 
-➡️ Acesse a seção [Testes Automatizados Performance](./testes-automatizados-api.md) para visualizar as execuções do testes com relatório de evidências.
+➡️ Acesse a seção [Testes Automatizados Performance](./testes-automatizados-performance.md) para visualizar as execuções do testes com relatório de evidências.
 
